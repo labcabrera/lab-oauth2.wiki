@@ -8,7 +8,6 @@
 
 === Users
 
-[cols="1,3"]
 |===
 |Display all            | `cut -d: -f1 /etc/passwd`
 |Create                 | `useradd -G ${g01,g02,g03...} ${user}`
@@ -201,6 +200,12 @@ export HTTPS_PROXY=$http_proxy
 |Open container bash console            | `docker exec -it ${containerName} bash`
 |Remove image                           | `docker rmi (-f) ${imageId}`
 |Remove all containers                  | `docker rm $(docker ps -a -q)`
+|===
+
+=== Gradle
+
+|===
+|Display runtime dependencies|`gradle dependencies --configuration runtime`
 |===
 
 ////
